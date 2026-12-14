@@ -1,3 +1,12 @@
+:root {
+  --primary: #1565c0;
+  --secondary: #888;
+  --background: #abc;
+  --card-bg: #e9e9e9;
+  --text-light: #fff;
+  --text-dark: #111;
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -10,4 +19,39 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+/* --- Fundo da página TOCList --- */
+.card-index {
+  background: var(--background);
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+/* --- Estilo dos cards de TOCs --- */
+.card-itself {
+  background: #eee;
+  border: none;
+  transition: all 0.25s ease-in-out;
+  cursor: pointer;
+  border-radius: 16px;
+}
+
+.card-itself:hover {
+  background: white;
+  box-shadow: 0 0 25px cyan !important;
+  transform: scale(102%);
+}
+
+.card-page {
+  background: var(--background);
+  min-height: 100vh;
+  padding-top: 40px;
+  border-radius: 16px;
+}
+
+.card-expanded {
+  background: #eee;
+  border: none;
+  border-radius: 16px;
 }
